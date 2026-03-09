@@ -8,7 +8,7 @@ import BottomArrowSliders from "./pages/BottomArrowSliders";
 
 function App() {
   return (
-    <BrowserRouter basename="/Intern-Project">
+    <BrowserRouter basename="/PopX-Mobile-App">
       <div className="min-h-screen flex items-center justify-center pb-[60px] bg-[#fafafa]">
         
         <div className="relative mt-8 w-[375px] h-[890px] border border-[#e1e1e1] flex flex-col shadow-sm">

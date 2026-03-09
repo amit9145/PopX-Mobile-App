@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "A modern mobile-first React application for PopX with seamless navigation and beautiful UI",
   "private": true,
-  "homepage": "https://amit9145.github.io/Intern-Project",
+  "homepage": "https://amit9145.github.io/PopX-Mobile-App",
   "dependencies": {
     "@testing-library/dom": "^10.4.1",
     "@testing-library/jest-dom": "^6.9.1",
